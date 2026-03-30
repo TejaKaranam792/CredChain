@@ -1,0 +1,6 @@
+﻿Testing Sepolia RPC with STATIC NETWORK: https://ethereum-sepolia-rpc.publicnode.com
+1. Provider initialized.
+2. Success! Current Block Number: 10554664
+3. Internal chainId: 11155111n
+
+CONCLUSION: Static network config skips the failing detection probe.
